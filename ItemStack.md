@@ -2,13 +2,13 @@ item have 5 method to add:
 
 // NBT's '"' need use '\\\"',
 
-// looks like \"str\": \"this is string nbt\",
+// looks like \\\"str\\\": \\\"this is string nbt\\\",
 
 // and dont not use line feed
 
 1. "name@count@meta@nbt"
 
-> "minecraft:stone@2@10@{\"str\":\"Hi_This_Is_Custom_Drop_Item\"}"
+> "minecraft:stone@2@10@{\\\"str\":\\\"Hi_This_Is_Custom_Drop_Item\\\"}"
 
 // the item will not hava nbt
 
