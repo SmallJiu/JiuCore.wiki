@@ -45,9 +45,9 @@ item have 5 method to add:
 5. JsonObject
 ```
 {
- "name": "minecraft:stone",//
- "count": 4,// if not fount, wiil use 1 to set item count
- "meta": 5,// if not fount, wiil use 0 to set item meta
+ "name": "minecraft:stone",// the item name, must need
+ "count": 4,// the item count/amount, if not fount, wiil use 1 to set item count
+ "meta": 5,// the item nbtTags, if not fount, wiil use 0 to set item meta
  "nbt":{
    "boolean":{
      "key": false
