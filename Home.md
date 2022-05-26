@@ -1,1 +1,1 @@
-Welcome to the JiuCore wiki!
+how to set an item: page
