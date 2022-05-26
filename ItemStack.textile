@@ -9,7 +9,6 @@ item have 5 method to add:
 // the item will not hava nbt
 // looks like 'name@count@meta@{}'
 2. "name@count@meta"
-
 > "minecraft:stone@2@10"
 
 // the item with use 'meta 0'
