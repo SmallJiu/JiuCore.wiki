@@ -9,16 +9,19 @@ item have 5 method to add:
 // the item will not hava nbt
 // looks like 'name@count@meta@{}'
 2. "name@count@meta"
+
 > "minecraft:stone@2@10"
 
 // the item with use 'meta 0'
 // looks like 'name@count@0'
 3. "name@count"
+
 > "minecraft:stone@2"
 
 // the item with use '1 count' and 'meta 0'
 // looks like 'name@1@0'
 4. "name"
+
 > "minecraft:stone"
 
 5. JsonObject
