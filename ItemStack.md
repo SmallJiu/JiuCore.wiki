@@ -1,3 +1,5 @@
+[Home](Home)
+
 item have 5 method to add:
 
 ***
@@ -108,3 +110,5 @@ item have 5 method to add:
   }
 }
 ```
+
+[Home](Home)
