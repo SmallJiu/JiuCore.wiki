@@ -43,7 +43,7 @@ item have 5 method to add:
 ***
 
 5. JsonObject
-``
+```
 {
  "name": "minecraft:stone",//
  "count": 4,// if not fount, wiil use 1 to set item count
@@ -55,4 +55,4 @@ item have 5 method to add:
    
  }
 }
-``
+```
