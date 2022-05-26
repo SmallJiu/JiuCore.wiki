@@ -82,6 +82,7 @@ item have 5 method to add:
     "tags":{ // use 'tags' to add more sub nbts
       "key":{ // the sub nbt will use normal nbt method to set
         // some tags...
+        "tags":{} // the sub nbt can add more and more sub nbt, use 'tags' to add it
       }
     }
   }
