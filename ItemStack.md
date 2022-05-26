@@ -75,6 +75,15 @@ item have 5 method to add:
     "short":{// use 'short' to add shorts
       "key":value
     },
+    "float_array":{// use 'float_array' to add float arrays
+      "key": [321,9345,6165]
+    },
+    "double_array":{// use 'double_array' to add double arrays
+      "key": [321.000000001, 9345, 6165]
+    },
+    "long_array":{// use 'long_array' to add long arrays
+      "key": [321,9345,6165]
+    },
     "int_array":{// use 'int_array' to add int arrays
       "key": [321,9345,6165]
     },
