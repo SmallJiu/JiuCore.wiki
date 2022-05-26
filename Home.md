@@ -1,1 +1,1 @@
-how to set an item: 
+how to set an item: [page](github.com/SmallJiu/JiuCore/wiki/ItemStack)
