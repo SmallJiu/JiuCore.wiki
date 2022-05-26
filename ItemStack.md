@@ -6,7 +6,7 @@ item have 5 method to add:
 
 // looks like \\\"key\\\": \\\"any value\\\",
 
-// and dont not use line feed
+// and dont use line feed
 
 1. "name@count@meta@nbt"
 
