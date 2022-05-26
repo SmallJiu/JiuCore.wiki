@@ -2,7 +2,7 @@ item have 5 method to add:
 
 // NBT's '"' need use '\\\"',
 
-// looks like \\\"str\\\": \\\"this is string nbt\\\",
+// looks like \\\"key\\\": \\\"any value\\\",
 
 // and dont not use line feed
 
