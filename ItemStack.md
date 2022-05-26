@@ -8,7 +8,7 @@ item have 5 method to add:
 
 1. "name@count@meta@nbt"
 
-> "minecraft:stone@2@10@{\\\"str\":\\\"Hi_This_Is_Custom_Drop_Item\\\"}"
+> "minecraft:stone@2@10@{\\\"str\":\\\"Hi_This_Is_Item\\\"}"
 
 ***
 
