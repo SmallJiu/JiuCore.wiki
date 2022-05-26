@@ -76,19 +76,22 @@ item have 5 method to add:
       "key":value
     },
     "float_array":{// use 'float_array' to add float arrays
-      "key": [321,9345,6165]
+      "key": [123.0123, 1646.8831, 1534.1238]
     },
     "double_array":{// use 'double_array' to add double arrays
-      "key": [321.000000001, 9345, 6165]
+      "key": [321.000000001, 16156.55913, 1843.81315464]
     },
     "long_array":{// use 'long_array' to add long arrays
-      "key": [321,9345,6165]
+      "key": [-9223372036854775808, 0, 9223372036854775807]
     },
     "int_array":{// use 'int_array' to add int arrays
-      "key": [321,9345,6165]
+      "key": [-2147483647, 0, 2147483647]
+    },
+    "short_array":{// use 'short_array' to add short arrays
+      "key": [-32768,0,32767]
     },
     "byte_array":{// use 'byte_array' to add byte arrays
-      "key": [1,3,4]
+      "key": [-128, 0, 127]
     },
     "string_array":{// use 'string_array' to add string arrays
       "key": ["111","jiujiujiu", "999"]
