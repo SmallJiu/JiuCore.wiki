@@ -1,3 +1,5 @@
+[Home](Home)
+
 entity drop have 2 item method to add:
 
 ```
@@ -24,3 +26,5 @@ entity drop have 2 item method to add:
   ]
 }
 ```
+
+[Home](Home)
