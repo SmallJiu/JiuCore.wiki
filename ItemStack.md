@@ -17,10 +17,9 @@ item have 5 method to add:
 
 > "minecraft:stone@2"
 
-// the item with use '1 count' and 'meta 0'
-// looks like 'name@1@0'
-4. "name"
-
+// the item with use '1 count' and 'meta 0'\n
+// looks like 'name@1@0'\n
+4. "name"\n
 > "minecraft:stone"
 
 5. JsonObject
