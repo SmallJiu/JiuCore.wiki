@@ -47,36 +47,36 @@ item have 5 method to add:
 {
   "name": "minecraft:stone",// the item name, must need
   "count": 4,// the item count/amount, if not fount, wiil use 1 to set item count
-  "meta": 5,// the item nbtTags, if not fount, wiil use 0 to set item meta
-  "nbt":{
-    "boolean":{
+  "meta": 5,// the item meta, if not fount, wiil use 0 to set item meta
+  "nbt":{// the item nbtTags, if not fount, item will not have nbt
+    "boolean":{ // use 'boolean' to add booleans
        "key": false
      },
-     "string":{
+     "string":{// use 'string' to add strings
       "key": "value" 
     },
-    "long":{
+    "long":{// use 'long' to add longs
       "key":value
     },
-    "int":{
+    "int":{// use 'int' to add ints
       "key":value
     },
-    "float":{
+    "float":{// use 'float' to add floats
       "key":value
     },
-    "double":{
+    "double":{// use 'double' to add doubles
       "key":value
     },
-    "byte":{
+    "byte":{// use 'byte' to add bytes
       "key":value
     },
-    "short":{
+    "short":{// use 'short' to add shorts
       "key":value
     },
-    "int_array":{
+    "int_array":{// use 'int_array' to add int arrays
       "key": [321,9345,6165]
     },
-    "byte_array":{
+    "byte_array":{// use 'byte_array' to add byte arrays
       "key": [1,3,4]
     },
     "tags":{
