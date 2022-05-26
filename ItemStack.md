@@ -10,6 +10,8 @@ item have 5 method to add:
 
 > "minecraft:stone@2@10@{\\\"str\":\\\"Hi_This_Is_Custom_Drop_Item\\\"}"
 
+***
+
 // the item will not hava nbt
 
 // looks like 'name@count@meta@{}'
@@ -17,6 +19,8 @@ item have 5 method to add:
 2. "name@count@meta"
 
 > "minecraft:stone@2@10"
+
+***
 
 // the item with use 'meta 0'
 
@@ -26,6 +30,8 @@ item have 5 method to add:
 
 > "minecraft:stone@2"
 
+***
+
 // the item with use '1 count' and 'meta 0'
 
 // looks like 'name@1@0'
@@ -33,5 +39,7 @@ item have 5 method to add:
 4. "name"
 
 > "minecraft:stone"
+
+***
 
 5. JsonObject
