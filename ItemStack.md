@@ -81,10 +81,10 @@ item have 5 method to add:
     "byte_array":{// use 'byte_array' to add byte arrays
       "key": [1,3,4]
     },
-    "string_array":{
+    "string_array":{// use 'string_array' to add string arrays
       "key": ["111","jiujiujiu", "999"]
     },
-    "boolean_array":{
+    "boolean_array":{// use 'boolean_array' to add boolean arrays
       "key": [false, true, false]
     },
     "tags":{ // use 'tags' to add more sub nbts
