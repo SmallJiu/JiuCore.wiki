@@ -1,6 +1,6 @@
 item have 5 method to add:
 
-// NBT's '"' need use \",
+// NBT's '"' need use \\\",
 
 // looks like \"str\": \"this is string nbt\",
 
